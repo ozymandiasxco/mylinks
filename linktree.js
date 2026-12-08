@@ -300,7 +300,7 @@ document.addEventListener("DOMContentLoaded", () => {
     // ======================================
 
     setTimeout(() => {
-        showNotification("WELCOME TO OZYMANDIAS");
+        showNotification("PLEASURE TO HAVE YOU HERE");
     }, 1800);
 
 
